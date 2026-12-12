@@ -50,7 +50,10 @@ This project explores customer demographics, purchasing behavior, product catego
 - `customer_personality_analysis.sql` — Complete, commented SQL queries organized by business question.
 - `README.md` — Project overview, methodology, SQL skills demonstrated, and business takeaways.
 
-- ## Query Output Preview
-![Query Output](query_result.png)
-## Query Output Preview
-![Query Output](query_result(2).png)
+- ---
+
+## Query Output Previews
+
+###![Query Output 1](query_result.png)
+
+###![Query Output 2](query_result(2).png)
