@@ -45,8 +45,6 @@ This project explores customer demographics, purchasing behavior, product catego
 
 ---
 
-## Query Output Preview
-![Query Output](query_result.png)
 
 ## Repository Files
 - `customer_personality_analysis.sql` — Complete, commented SQL queries organized by business question.
