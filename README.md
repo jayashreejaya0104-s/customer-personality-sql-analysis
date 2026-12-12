@@ -52,4 +52,5 @@ This project explores customer demographics, purchasing behavior, product catego
 
 - ## Query Output Preview
 ![Query Output](query_result.png)
+## Query Output Preview
 ![Query Output](query_result(2).png)
