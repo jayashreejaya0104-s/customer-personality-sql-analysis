@@ -60,4 +60,4 @@ This project explores customer demographics, purchasing behavior, product catego
 ![Query Result 1](./query_result.png)
 
 ### 2. Query Result 2
-![Query Result 2](https://github.com/jayashreejaya0104-s/customer-personality-sql-analysis/commit/e8974841439b2236eab453d7ada6d608d91b9be6#diff-be9375be39f1a08022d64991102430a94d955e5c695d915e855cb07bc016d958)
+![Query Result 2](query_result (2).png)
