@@ -1,5 +1,4 @@
 # customer-personality-sql-analysis
-# Customer Personality Analysis (SQL Project)
 
 ## Project Overview
 This project explores customer demographics, purchasing behavior, product category spending, sales channel preferences, and marketing campaign responses using **MySQL**. The goal is to uncover high-value customer segments and actionable insights to improve targeted marketing and customer retention.
@@ -45,15 +44,6 @@ This project explores customer demographics, purchasing behavior, product catego
 
 ---
 
-
-## Repository Files
-- `customer_personality_analysis.sql` — Complete, commented SQL queries organized by business question.
-- `README.md` — Project overview, methodology, SQL skills demonstrated, and business takeaways.
-
-- ---
-
----
-
 ## Query Output Previews
 
 ### 1. Query Result 1
@@ -61,3 +51,12 @@ This project explores customer demographics, purchasing behavior, product catego
 
 ### 2. Query Result 2
 ![Query Result 2](https://github.com/jayashreejaya0104-s/customer-personality-sql-analysis/commit/e8974841439b2236eab453d7ada6d608d91b9be6#diff-be9375be39f1a08022d64991102430a94d955e5c695d915e855cb07bc016d958)
+
+
+## Repository Files
+- `customer_personality_analysis.sql` — Complete, commented SQL queries organized by business question.
+- `README.md` — Project overview, methodology, SQL skills demonstrated, and business takeaways.
+
+- ---
+
+
